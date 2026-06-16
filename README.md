@@ -1,6 +1,6 @@
 # README
 
-1. Please clone the code from github repository https://github.com/yadavrk/weatherapp .
+1. Please clone the code from github repository https://github.com/yadavrk/myweatherapp .
 2. Open terminal and go to weatherapp then run 'bundle install' command.
 3. To start rails server please run 'rails server' command.
 4. Please open app in browser http://localhost:3000 .
